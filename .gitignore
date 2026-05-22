@@ -1,0 +1,14 @@
+# Cache e arquivos de importação automática da Godot
+.godot/
+
+# Arquivos de exportação (caso você gere o executável do jogo na mesma pasta)
+*.export.cfg
+export_presets.cfg
+
+# Builds geradas (opcional, bom ter se você exportar para essas pastas)
+build/
+dist/
+
+# Arquivos de configuração de editores externos (como VS Code)
+.vscode/
+.idea/
